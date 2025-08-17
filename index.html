@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat AI</title>
+    <meta name="description" content="Aplicação de chat inteligente com interface moderna e responsiva">
+    <meta name="theme-color" content="#667eea">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <header>
+            <div class="header-content">
+                <div class="header-info">
+                    <div class="header-avatar">
+                        <i class="fas fa-robot text-white text-lg"></i>
+                    </div>
+                    <div>
+                        <h1 class="header-title">Chat AI</h1>
+                        <p class="header-subtitle">Assistente inteligente</p>
+                    </div>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot"></div>
+                    <span class="status-text">Online</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Chat Area -->
+        <main>
+            <div class="chat-wrapper">
+                <div id="chat-content">
+                    <!-- Welcome Message -->
+                    <div class="welcome-message">
+                        <div class="welcome-card">
+                            <div class="welcome-icon">
+                                <i class="fas fa-comments text-white text-2xl"></i>
+                            </div>
+                            <h2 class="welcome-title">Bem-vindo ao Chat AI!</h2>
+                            <p class="welcome-text">Faça uma pergunta ou inicie uma conversa. Estou aqui para ajudar!</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Typing Indicator -->
+                    <div class="typing-indicator">
+                        <div class="typing-dots">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer Input Area -->
+        <footer>
+            <div class="input-wrapper">
+                <form id="chat-form">
+                    <div class="input-container">
+                        <textarea 
+                            id="user-input" 
+                            placeholder="Digite sua mensagem..."
+                            rows="1"
+                            aria-label="Digite sua mensagem"
+                            autocomplete="off"
+                            spellcheck="true"
+                        ></textarea>
+                        <div class="input-icon">
+                            <i class="fas fa-paper-plane text-sm"></i>
+                        </div>
+                    </div>
+                    <button 
+                        type="submit" 
+                        class="send-button"
+                        aria-label="Enviar mensagem"
+                        title="Enviar mensagem (Enter)"
+                    >
+                        <i class="fas fa-arrow-up text-lg"></i>
+                    </button>
+                </form>
+                <p class="input-help">
+                    Pressione Enter para enviar • Shift+Enter para nova linha
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
